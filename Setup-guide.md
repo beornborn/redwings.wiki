@@ -1,5 +1,3 @@
-# Setup guide
-
 #### 1. Install Ruby
 
 * terminal: rvm install version
