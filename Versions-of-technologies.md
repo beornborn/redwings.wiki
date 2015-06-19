@@ -11,7 +11,7 @@
 gem 'pg', '0.18.2'
 ```
 
-*  Magical Authentication for Rails 4. https://github.com/NoamB/sorcery
+*  Magical Authentication for Rails. https://github.com/NoamB/sorcery
 ```
 gem 'sorcery', '0.9.1'
 ```
