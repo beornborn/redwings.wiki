@@ -21,7 +21,7 @@ gem 'sorcery', '0.9.1'
 gem 'bootstrap-sass', '3.2.0'
 ```
 
-* Awesome Print is a Ruby library that pretty prints Ruby objects in full color exposing their internal structure with proper indentation. Read more: https://github.com/michaeldv/awesome_print
+* Awesome Print is a Ruby library that pretty prints Ruby objects in full color exposing their internal structure with proper indentation. https://github.com/michaeldv/awesome_print
 ```
  gem 'awesome_print', '1.6.1'
 ```
