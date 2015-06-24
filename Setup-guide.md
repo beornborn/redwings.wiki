@@ -64,17 +64,29 @@ $ rake test
 $ heroku git:clone -a 'app_name'
 ```
 
-* Database migration:
-```
-$ heroku run rake db:migrate
-```
 
 * View the logs:
 ```
 $  heroku logs
 ```
 
+##### Staging enveroment
+* Create staging app:
+```
+$ heroku create --remote staging
+```
 * Deploy your code:
 ```
-$ git push heroku master
+$ git push staging master
 ```
+
+##### Production enviroment
+* Create production app:
+```
+$ heroku create --remote production
+```
+* Deploy your code:
+```
+$ git push production master
+```
+More info about multiple enviroments. https://devcenter.heroku.com/articles/multiple-environments
