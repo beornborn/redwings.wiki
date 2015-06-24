@@ -57,7 +57,7 @@ $ rake db:migrate RAILS_ENV=test
 $ rake test
 ```
 
-#### 9. Heroku configuration. [more](https://devcenter.heroku.com/articles/getting-started-with-rails4#dyno-sleeping-and-scaling)
+#### 9. Work with Heroku. [more](https://devcenter.heroku.com/articles/getting-started-with-rails4#dyno-sleeping-and-scaling)
 
 * Git cloning the app from repository:
 ```
@@ -69,7 +69,7 @@ $ heroku git:clone -a 'app_name'
 $ heroku run rake db:migrate
 ```
 
-* View the logs
+* View the logs:
 ```
 $  heroku logs
 ```
