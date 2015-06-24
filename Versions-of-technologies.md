@@ -25,3 +25,13 @@ gem 'bootstrap-sass', '3.2.0'
 ```
  gem 'awesome_print', '1.6.1'
 ```
+
+* Makes running your Rails app easier for Heroku. https://github.com/heroku/rails_12factor
+```
+gem 'rails_12factor', '0.0.3'
+```
+
+* Puma is a simple, fast, threaded, and highly concurrent HTTP 1.1 server for Ruby/Rack applications. https://github.com/puma/puma
+```
+gem 'puma', '2.11.3'
+```
