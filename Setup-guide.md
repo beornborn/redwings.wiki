@@ -61,7 +61,7 @@ $ rake test
 
 * Git cloning the app repository:
 ```
-$ heroku git:clone -a redwings
+$ heroku git:clone -a 'app_name'
 ```
 
 * Add ruby version in Gemfile:
