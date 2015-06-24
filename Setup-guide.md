@@ -46,18 +46,7 @@ $ rails s
 $ git init flow
 ```
 
-#### 8. Testing. [more](http://guides.rubyonrails.org/testing.html)
-
-* Migration for test enviroment:
-```
-$ rake db:migrate RAILS_ENV=test
-```
-* Run tests:
-```
-$ rake test
-```
-
-#### 9. Work with Heroku. [more](https://devcenter.heroku.com/articles/getting-started-with-rails4#dyno-sleeping-and-scaling)
+#### 8. Work with Heroku. [more](https://devcenter.heroku.com/articles/getting-started-with-rails4#dyno-sleeping-and-scaling)
 
 * Git cloning the app from repository:
 ```
