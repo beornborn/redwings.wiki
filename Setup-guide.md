@@ -68,6 +68,11 @@ $ heroku run rake db:migrate
 $  heroku logs
 ```
 
+* Deploy your code:
+```
+$ git push heroku master
+```
+
 ##### Staging enveroment
 * Create staging app:
 ```
