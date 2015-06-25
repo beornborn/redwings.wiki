@@ -53,9 +53,19 @@ $ git init flow
 $ heroku login
 ```
 
-* Deploy the app:
+* Deploy your application to Heroku:
 ```
 $ heroku create
+```
+
+* If you are using the database in your application you need to manually migrate the database by running:
+```
+$ heroku run rake db:migrate
+```
+
+* Visit your application:
+```
+$ heroku open
 ```
 
 * Deploy your code:
@@ -68,10 +78,6 @@ $ git push heroku master
 $ heroku run console
 ```
 
-* Migrate database:
-```
-$ heroku run rake db:migrate
-```
 
 * View the logs:
 ```
