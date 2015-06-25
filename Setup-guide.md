@@ -58,6 +58,10 @@ $ heroku git:clone -a 'app_name'
 $ heroku run console
 ```
 
+* Migrate database:
+```
+$ heroku run rake db:migrate
+```
 
 * View the logs:
 ```
