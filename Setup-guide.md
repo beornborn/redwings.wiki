@@ -58,6 +58,8 @@ $ heroku login
 $ heroku create
 ```
 
+[Managing Multiple Environments for an App](https://devcenter.heroku.com/articles/multiple-environments)
+
 * If you are using the database in your application you need to manually migrate the database by running:
 ```
 $ heroku run rake db:migrate
@@ -83,5 +85,3 @@ $ heroku run console
 ```
 $  heroku logs
 ```
-
-More info about heroku multiple enviroments: https://devcenter.heroku.com/articles/multiple-environments
