@@ -72,24 +72,4 @@ $  heroku logs
 ```
 $ git push heroku master
 ```
-
-##### Staging enveroment
-* Create staging app:
-```
-$ heroku create --remote staging
-```
-* Deploy your code:
-```
-$ git push staging master
-```
-
-##### Production enviroment
-* Create production app:
-```
-$ heroku create --remote production
-```
-* Deploy your code:
-```
-$ git push production master
-```
-More info about multiple enviroments. https://devcenter.heroku.com/articles/multiple-environments
+More info about heroku multiple enviroments. https://devcenter.heroku.com/articles/multiple-environments
