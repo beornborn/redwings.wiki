@@ -72,4 +72,4 @@ $  heroku logs
 ```
 $ git push heroku master
 ```
-More info about heroku multiple enviroments. https://devcenter.heroku.com/articles/multiple-environments
+More info about heroku multiple enviroments: https://devcenter.heroku.com/articles/multiple-environments
