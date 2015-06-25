@@ -48,19 +48,17 @@ $ git init flow
 
 #### 8. Work with Heroku. [more](https://devcenter.heroku.com/articles/getting-started-with-rails4#dyno-sleeping-and-scaling)
 
-* Set up. https://devcenter.heroku.com/articles/getting-started-with-ruby#set-up
+* Set up ([more](https://devcenter.heroku.com/articles/getting-started-with-ruby#set-up)):
 ```
 $ heroku login
 ```
 
-* Deploy your application to Heroku:
+* Deploy your application to Heroku ([multiple environments](https://devcenter.heroku.com/articles/multiple-environments)):
 ```
 $ heroku create
 ```
 
-[Managing Multiple Environments for an App](https://devcenter.heroku.com/articles/multiple-environments)
-
-* If you are using the database in your application you need to manually migrate the database by running:
+* Migrate your database:
 ```
 $ heroku run rake db:migrate
 ```
