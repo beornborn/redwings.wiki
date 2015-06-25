@@ -48,10 +48,6 @@ $ git init flow
 
 #### 8. Work with Heroku. [more](https://devcenter.heroku.com/articles/getting-started-with-rails4#dyno-sleeping-and-scaling)
 
-* Git cloning the app from repository:
-```
-$ heroku git:clone -a 'app_name'
-```
 
 * Run console:
 ```
