@@ -53,11 +53,6 @@ $ git init flow
 $ heroku login
 ```
 
-* Deploy your application to Heroku ([multiple environments](https://devcenter.heroku.com/articles/multiple-environments)):
-```
-$ heroku create
-```
-
 * Migrate your database:
 ```
 $ heroku run rake db:migrate
@@ -83,3 +78,5 @@ $ heroku run console
 ```
 $  heroku logs
 ```
+
+* [Heroku multiple environments](https://devcenter.heroku.com/articles/multiple-environments)
