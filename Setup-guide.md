@@ -53,6 +53,11 @@ $ git init flow
 $ heroku git:clone -a 'app_name'
 ```
 
+* Run console:
+```
+$ heroku run console
+```
+
 
 * View the logs:
 ```
