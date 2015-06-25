@@ -48,6 +48,20 @@ $ git init flow
 
 #### 8. Work with Heroku. [more](https://devcenter.heroku.com/articles/getting-started-with-rails4#dyno-sleeping-and-scaling)
 
+* Set up. https://devcenter.heroku.com/articles/getting-started-with-ruby#set-up
+```
+$ heroku login
+```
+
+* Deploy the app:
+```
+$ heroku create
+```
+
+* Deploy your code:
+```
+$ git push heroku master
+```
 
 * Run console:
 ```
@@ -64,8 +78,4 @@ $ heroku run rake db:migrate
 $  heroku logs
 ```
 
-* Deploy your code:
-```
-$ git push heroku master
-```
 More info about heroku multiple enviroments: https://devcenter.heroku.com/articles/multiple-environments
