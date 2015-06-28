@@ -16,6 +16,11 @@ gem 'pg', '0.18.2'
 gem 'sorcery', '0.9.1'
 ```
 
+* Twitter Bootstrap 3.2 for Rails 4 Asset Pipeline. https://github.com/seyhunak/twitter-bootstrap-rails
+```
+gem 'twitter-bootstrap-rails', :git => 'git://github.com/seyhunak/twitter-bootstrap-rails.git'
+```
+
 * Awesome Print is a Ruby library that pretty prints Ruby objects in full color exposing their internal structure with proper indentation. https://github.com/michaeldv/awesome_print
 ```
  gem 'awesome_print', '1.6.1'
