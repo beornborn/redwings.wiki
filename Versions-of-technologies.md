@@ -21,6 +21,11 @@ gem 'sorcery', '0.9.1'
 gem 'twitter-bootstrap-rails', :git => 'git://github.com/seyhunak/twitter-bootstrap-rails.git'
 ```
 
+* Slim is a fast, lightweight templating engine with support for Rails 3 and 4 Read more: https://github.com/slim-template/slim
+’’’
+gem 'slim', '~> 3.0.6'
+’’’
+
 * Awesome Print is a Ruby library that pretty prints Ruby objects in full color exposing their internal structure with proper indentation. https://github.com/michaeldv/awesome_print
 ```
  gem 'awesome_print', '1.6.1'
