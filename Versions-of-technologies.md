@@ -40,3 +40,13 @@ gem 'rails_12factor', '0.0.3'
 ```
 gem 'puma', '2.11.3'
 ```
+
+* A Ruby wrapper for the Slack API. Read more: https://github.com/aki017/slack-ruby-gem
+```
+gem 'slack-api', '1.1.6'
+```
+
+* Embed the V8 JavaScript interpreter into Ruby.. Read more: https://github.com/cowboyd/therubyracer
+```
+gem 'therubyracer', '0.12.2'
+```
