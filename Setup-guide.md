@@ -90,11 +90,6 @@ $ heroku run rake db:migrate
 $ heroku open
 ```
 
-* Deploy your code:
-```
-$ git push heroku master
-```
-
 * Run console:
 ```
 $ heroku run console
