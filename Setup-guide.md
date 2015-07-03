@@ -34,7 +34,7 @@ $ bundle
 ```
 Copy database.yml from config/examples/database.yml to config/database.yml
 ```
-Next, fill in your credentials into database.yml like this (type your Linux OS user name instead of linuxusername):
+Next, fill in your credentials into database.yml like this (type your Linux OS user name instead of **linuxusername** and change the **password**):
 ```
     development:
       adapter: postgresql
@@ -42,7 +42,7 @@ Next, fill in your credentials into database.yml like this (type your Linux OS u
       database: redwings_development
       pool: 5
       username: linuxusername
-      password: 
+      password: change_me_now
 
     test:
       adapter: postgresql
@@ -50,13 +50,11 @@ Next, fill in your credentials into database.yml like this (type your Linux OS u
       database: redwings_test
       pool: 5
       username: linuxusername
-      password: 
+      password: change_me_now
 ```
 Then run:
 ```
-$ rake db:create
-```
-And:
+$ rake db:create 
 $ rake db:migrate
 ```
 
