@@ -32,29 +32,9 @@ $ bundle
 
 #### 5. Setup your database [more](https://www.digitalocean.com/community/tutorials/how-to-setup-ruby-on-rails-with-postgres)
 ```
-copy database.yml from config/examples/database.yml to config/database.yml
+Copy database.yml from config/examples/database.yml to config/database.yml
 ```
-Type this command in the terminal to switch into the Postgres user:
-```
-$ sudo su - postgres
-```
-To log into the prompt interface:
-```
-$ pgql 
-```
-To create a role (user) for the application (type your Linux OS user name instead of linuxusername):
-```
-$ create role linuxusername with createdb login password 'redwingpassword'; 
-```
-To check that the new role has been created:
-```
-$ \du 
-```
-To quit prompt:
-```
-$ \q 
-```
-Next, fill in your credentials into database.yml like this:
+Next, fill in your credentials into database.yml like this (type your Linux OS user name instead of linuxusername):
 ```
     development:
       adapter: postgresql
@@ -62,7 +42,7 @@ Next, fill in your credentials into database.yml like this:
       database: redwings_development
       pool: 5
       username: linuxusername
-      password: redwingpassword
+      password: 
 
     test:
       adapter: postgresql
@@ -70,13 +50,14 @@ Next, fill in your credentials into database.yml like this:
       database: redwings_test
       pool: 5
       username: linuxusername
-      password: redwingpassword
+      password: 
 ```
 Then run:
 ```
 $ rake db:create
 ```
-
+$ rake db:migrate
+```
 #### 6. Run
 ```
 $ rails s 
