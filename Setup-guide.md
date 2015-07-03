@@ -65,7 +65,7 @@ $ rails s
 
 #### 7. Work with git flow [more](http://danielkummer.github.io/git-flow-cheatsheet/)
 ```
-$ git init flow
+$ git init flow -fd
 ```
 
 #### 8. Work with Heroku. [more](https://devcenter.heroku.com/articles/getting-started-with-rails4#dyno-sleeping-and-scaling)
@@ -75,7 +75,12 @@ $ git init flow
 $ heroku login
 ```
 
-* Migrate your database:
+* Add remote heroku:
+```
+$ git remote add heroku git@heroku.com:redwings.git
+```
+
+* If heroku is set up correctly you should be able to, for example, migrate your database:
 ```
 $ heroku run rake db:migrate
 ```
