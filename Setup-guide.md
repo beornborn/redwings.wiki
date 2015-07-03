@@ -29,7 +29,10 @@ $ git clone https://github.com/kiev-ruby/redwings.git
 $ bundle
 ```
 
-* copy and configure database.yml from config/examples/database.yml to config/database.yml
+* copy database.yml from config/examples/database.yml to config/database.yml
+* sudo su - postgres   - to switch into the Postgres user
+* pgql                 - to log into the prompt interface
+* 
 
 #### 5. Setup your database [more](https://www.digitalocean.com/community/tutorials/how-to-setup-ruby-on-rails-with-postgres)
 ```
