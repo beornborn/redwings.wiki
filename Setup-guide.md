@@ -55,21 +55,22 @@ To quit prompt:
 $ \q 
 ```
 Next, fill in your credentials into database.yml like this:
+```
     development:
-  adapter: postgresql
-  encoding: unicode
-  database: redwings_development
-  pool: 5
-  username: linuxusername
-  password: redwingpassword
+      adapter: postgresql
+      encoding: unicode
+      database: redwings_development
+      pool: 5
+      username: linuxusername
+      password: redwingpassword
 
-test:
-  adapter: postgresql
-  encoding: unicode
-  database: redwings_test
-  pool: 5
-  username: linuxusername
-  password: redwingpassword
+    test:
+      adapter: postgresql
+      encoding: unicode
+      database: redwings_test
+      pool: 5
+      username: linuxusername
+      password: redwingpassword
 ```
 Then run:
 ```
