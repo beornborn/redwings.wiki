@@ -14,6 +14,3 @@ Team management service
 выполненные задания заливаем в соответстующей ветке, делаем пул-реквест, ассайним на меня
 
 WORKING WITH THE GIT-FLOW APPROACH http://danielkummer.github.io/git-flow-cheatsheet/
-
-relation model
-https://drive.google.com/file/d/0B4NAAlVHXYk5a3FWTG1XWXp3U28/view?usp=sharing (open via draw.io)
