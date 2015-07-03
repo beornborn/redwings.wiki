@@ -42,17 +42,34 @@ To log into the prompt interface:
 ```
 $ pgql 
 ```
-To create a role (user) for the application:
+To create a role (user) for the application (type your Linux OS user name instead of linuxusername):
 ```
-$ create role redwings with createdb login password 'redwingpassword'; 
+$ create role linuxusername with createdb login password 'redwingpassword'; 
 ```
-To check the new role has been created:
+To check that the new role has been created:
 ```
 $ \du 
 ```
 To quit prompt:
 ```
 $ \q 
+```
+Next, fill in your credentials into database.yml like this:
+    development:
+  adapter: postgresql
+  encoding: unicode
+  database: redwings_development
+  pool: 5
+  username: linuxusername
+  password: redwingpassword
+
+test:
+  adapter: postgresql
+  encoding: unicode
+  database: redwings_test
+  pool: 5
+  username: linuxusername
+  password: redwingpassword
 ```
 Then run:
 ```
