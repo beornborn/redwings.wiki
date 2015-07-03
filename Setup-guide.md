@@ -21,7 +21,7 @@ $ sudo apt-get install pgadmin3
 $ gem install bundler
 ```
 
-#### 4. Configuration
+#### 4. Configuration 
 ```
 $ git clone https://github.com/kiev-ruby/redwings.git
 ``` 
@@ -29,13 +29,16 @@ $ git clone https://github.com/kiev-ruby/redwings.git
 $ bundle
 ```
 
-* copy database.yml from config/examples/database.yml to config/database.yml
-* sudo su - postgres   - to switch into the Postgres user
-* pgql                 - to log into the prompt interface
-* 
 
 #### 5. Setup your database [more](https://www.digitalocean.com/community/tutorials/how-to-setup-ruby-on-rails-with-postgres)
 ```
+* copy database.yml from config/examples/database.yml to config/database.yml
+* **sudo su - postgres**   _- type this command in the terminal to switch into the Postgres user_
+* **pgql**                 _- to log into the prompt interface_
+* **create role redwings with createdb login password 'redwingpassword';** _-to create a role (user) for the application. 
+* **\d** _- to check the new role has been created
+* **\q** _- quit prompt
+
 $ rake db:create
 ```
 
