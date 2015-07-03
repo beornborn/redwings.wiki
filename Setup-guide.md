@@ -56,8 +56,11 @@ Then run:
 ```
 $ rake db:create
 ```
+And:
 $ rake db:migrate
 ```
+
+
 #### 6. Run
 ```
 $ rails s 
