@@ -31,6 +31,11 @@ gem 'slim', '~> 3.0.6'
  gem 'awesome_print', '1.6.1'
 ```
 
+* Rspec-rails is a testing framework for Rails 4.x. https://github.com/rspec/rspec-rails
+```
+gem 'rspec-rails', '3.3.2'
+```
+
 * Makes running your Rails app easier for Heroku. https://github.com/heroku/rails_12factor
 ```
 gem 'rails_12factor', '0.0.3'
