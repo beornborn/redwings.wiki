@@ -11,6 +11,11 @@
 gem 'pg', '0.18.2'
 ```
 
+* Clockwork - a clock process to replace cron. https://github.com/tomykaira/clockwork
+```
+gem 'clockwork', '1.2.0'
+ ```
+
 *  Magical Authentication for Rails. https://github.com/NoamB/sorcery
 ```
 gem 'sorcery', '0.9.1'
