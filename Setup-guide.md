@@ -102,4 +102,35 @@ $  heroku logs
 ```
 
 * [Heroku multiple environments](https://devcenter.heroku.com/articles/multiple-environments)
+
+
+#### 9. Work with sidekiq
+
+* Install sidekiq gem:
+```
+$ gem install sidekiq
+```
+* Install redis ([more](http://redis.io/topics/quickstart)) :
+```
+$ wget http://download.redis.io/redis-stable.tar.gz
+```
+```
+$ tar xvzf redis-stable.tar.gz
+```
+```
+$ cd redis-stable
+```
+```
+$ make
+```
+
+* Start redis server with:
+```
+$ redis-server
+```
+
+
+* Run sidekiq:
+```
+$ bundle exec sidekiq
 ```
