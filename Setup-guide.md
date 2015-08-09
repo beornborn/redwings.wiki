@@ -110,25 +110,16 @@ $  heroku logs
 ```
 $ gem install sidekiq
 ```
-* Install redis ([more](http://redis.io/topics/quickstart)) :
+* Install and run redis ([more](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-redis)) :
 ```
 $ wget http://download.redis.io/redis-stable.tar.gz
-```
-```
 $ tar xvzf redis-stable.tar.gz
-```
-```
 $ cd redis-stable
-```
-```
 $ make
+$ sudo make install
+$ cd utils
+$ sudo ./install_server.sh
 ```
-
-* Start redis server with:
-```
-$ redis-server
-```
-
 
 * Run sidekiq:
 ```
