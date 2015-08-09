@@ -54,7 +54,7 @@ Next, fill in your credentials into database.yml like this (type your Linux OS u
 ```
 Then run:
 ```
-$ rake db:setup
+$ rake db:create db:sync
 ```
 
 
