@@ -104,7 +104,7 @@ $  heroku logs
 * [Heroku multiple environments](https://devcenter.heroku.com/articles/multiple-environments)
 
 
-#### 9. Work with sidekiq
+#### 9. Work with sidekiq on local machine
 
 * Install sidekiq gem:
 ```
